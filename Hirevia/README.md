@@ -1,6 +1,6 @@
 # Hirevia frontend
 
-## Run locally
+## Run locally..
 
 1. Start MongoDB, then start the API from `backend` with `npm run dev`. The backend
    reads `MONGODB_URI`, `JWT_SECRET`, `PORT` and `CLIENT_URL` from its `.env` file.
